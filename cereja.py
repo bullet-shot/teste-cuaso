@@ -40,6 +40,17 @@ def cereja(size):
     t.forward(50)
     t.end_fill()
 
+def laranja(size):
+    t.fillcolor("orange")
+    t.begin_fill()
+    t.circle(100)
+    t.end_fill()
+    t.penup()
+    t.left(90)
+    t.forward(200)
+    t.pendown()
+   
+    t.forward(15)
 
 def spawncereja(coordX,coordY):
     t.penup()
@@ -48,6 +59,14 @@ def spawncereja(coordX,coordY):
     size =random.randint(40, 60)
     cereja(size)
 
+def spawnlaranja(coordX,coordY):
+    t.penup()
+    t.goto(coordX,coordY)
+    t.pendown()
+    size=random.randint(40,60)
+    laranja(size)
+
 turtle.onscreenclick(spawncereja,1)
+turtle.onscreenclick(spawnlaranja, 3)
 
 turtle.done()
