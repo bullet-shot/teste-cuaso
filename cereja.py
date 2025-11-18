@@ -1,0 +1,53 @@
+import turtle
+import random
+t = turtle.Turtle()
+turtle.tracer(False)
+
+def cereja(size):
+    t.color("black")
+    t.fillcolor("red")
+    t.begin_fill()
+    t.circle(size)
+    t.end_fill()
+    t.penup()
+    t.forward(100)
+    t.pendown()
+    t.color("black")
+    t.fillcolor("red")
+    t.begin_fill()
+    t.circle(size)
+    t.end_fill()
+    t.left(90)
+    t.penup()
+    t.forward(102)
+    t.color("green")
+    t.fillcolor("green")
+    t.pendown()
+    t.left(30)
+    t.forward(90)
+    t.left(120)
+    t.forward(100)
+    t.penup()
+    t.left(180)
+    t.forward(100)
+    t.pendown()
+    t.fillcolor("green")
+    t.begin_fill()
+    t.forward(40)
+    t.right(120)
+    t.forward(70)
+    t.left(230)
+    t.forward(50)
+    t.end_fill()
+
+
+def spawncereja(coordX,coordY):
+    t.penup()
+    t.goto(coordX,coordY)
+    t.pendown()
+    size =random.randint(40, 60)
+    cereja(size)
+
+turtle.onscreenclick(spawncereja,1)
+
+turtle.done()
